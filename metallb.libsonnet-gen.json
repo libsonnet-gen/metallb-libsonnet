@@ -1,0 +1,10 @@
+{
+  "description": "metallb jsonnet library",
+  "groups": "metallb.io",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/metallb/metallb",
+    "crdPath": "config/crd/bases",
+    "versionLimit": 4
+  }
+}
